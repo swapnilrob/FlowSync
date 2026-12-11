@@ -11,11 +11,11 @@ import contextlib
 
 from fastapi import APIRouter, FastAPI, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 
 from backend.schemas import (ApprovalModeRequest, DisruptionRequest, ExperimentRequest,
                              ModeRequest, ResetRequest, ScenarioRequest, StartRequest, StepRequest)
-from backend.service import ServiceError, SimulationService
+from backend.service import RESULTS_DIR, ServiceError, SimulationService
 
 TICK_WALL_S = 0.1
 service = SimulationService()
@@ -132,6 +132,14 @@ def passenger_eta(stop_id: str = Query(..., pattern=r"^S\d{2}$")):
 @api.get("/results")
 def results():
     return service.saved_results()
+
+
+@api.get("/results/raw.csv")
+def results_csv():
+    p = RESULTS_DIR / "raw_results.csv"
+    if not p.exists():
+        raise ServiceError(404, "no saved results")
+    return FileResponse(p, media_type="text/csv", filename="flowsync_raw_results.csv")
 
 
 @api.post("/experiments/run")

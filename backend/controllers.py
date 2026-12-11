@@ -120,7 +120,7 @@ def flowsync_policy(obs: ObservedState, route: Route, cfg: RunConfig, bus_id: st
     if base.J - best.J >= MIN_IMPROVEMENT:
         pct = 100 * (base.W - best.W) / base.W if base.W else 0.0
         return Decision(h, f"hold {h}s: predicted cost {base.J:.3f} -> {best.J:.3f} "
-                           f"(waiting -{pct:.0f}%, gap ahead {front:.0f}s, behind {rear:.0f}s)",
+                           f"(predicted waiting {-pct:+.1f}%, gap ahead {front:.0f}s, behind {rear:.0f}s)",
                         conf, "full", pred)
     return Decision(0, "no hold improves predicted cost enough", conf, "full", pred)
 
