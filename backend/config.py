@@ -68,6 +68,7 @@ class RunConfig(BaseModel):
     alight_s: float = 1.5
     terminal_turnaround_s: int = 20
     nominal_dwell_s: float = 30
+    schedule_recovery_s: int = 240     # timetable slack at terminal
     scenario_windows: dict = Field(default_factory=dict)
 
     @model_validator(mode="after")
@@ -127,7 +128,8 @@ class Route:
 
 
 def nominal_round_trip_s(route: Route, cfg: RunConfig) -> float:
-    return route.nominal_travel_s + route.n_stops * cfg.nominal_dwell_s + cfg.terminal_turnaround_s
+    return (route.nominal_travel_s + route.n_stops * cfg.nominal_dwell_s
+            + cfg.terminal_turnaround_s + cfg.schedule_recovery_s)
 
 
 def target_headway_s(route: Route, cfg: RunConfig) -> int:
