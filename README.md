@@ -3,6 +3,8 @@
 **Confidence-aware, demand-aware bus holding for crowded urban corridors.**
 A simulation-first prototype for the **WFEO Hackathon 2027, Challenge 3: Smart, Digital & Data-Driven Transport**.
 
+![FlowSync dashboard: live corridor, dispatcher recommendation and decision log](docs/dashboard.png)
+
 > ⚠️ **All data in this repository is synthetic.** The corridor is a 12-stop schematic inspired by the Mirpur–Banani circular route in Dhaka. Stop positions, travel times and demand are modelled, not measured. Every result below is a simulation output, not a field measurement.
 
 ---
@@ -63,6 +65,10 @@ The full method, findings and limitations are in [`results/evaluation_report.md`
 
 ![Average passenger waiting time by scenario](results/charts/mean_wait.png)
 
+The dashboard's Results tab shows the same benchmark interactively:
+
+![Results tab of the dashboard](docs/results_tab.png)
+
 ---
 
 ## Architecture
@@ -104,7 +110,7 @@ The controller **never reads simulation truth or future events**. It sees only t
 Requirements: **Python 3.11+** (tested on 3.13 and 3.14) and **Node.js 20.19+** (tested on 22 and 24).
 
 ```bash
-git clone https://github.com/<your-username>/FlowSync.git
+git clone https://github.com/swapnilrob/FlowSync.git
 cd FlowSync
 python -m venv .venv
 # Windows (PowerShell):  .venv\Scripts\Activate.ps1
@@ -208,6 +214,7 @@ FlowSync/
 ├── data/               Synthetic route, demand profile, run configuration
 ├── results/            Held-out benchmark outputs, report and charts
 ├── tools/              Data generator, chart plotting, quick dev comparison
+├── docs/               Screenshots used in this README
 └── AGENTS.md           Rules for coding assistants working on this repo
 ```
 
@@ -227,9 +234,11 @@ FlowSync/
 
 ## Team
 
-| Name | Role |
-|---|---|
-| _to be added_ | |
+- Swapnil Rob
+- Afiah Tabassum Mou
+- Akil Hossain
+- Abdullah Khondoker
+- Saber Sadik
 
 Built for the WFEO Hackathon 2027 (Sustainable Transport Engineering).
 
