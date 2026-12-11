@@ -1,0 +1,102 @@
+{
+  "provenance": "synthetic",
+  "terminal_stop_id": "S01",
+  "stops": [
+    {
+      "stop_id": "S01",
+      "name": "Mirpur 10 (modeled)",
+      "order": 0,
+      "x": 0.5,
+      "y": 0.12,
+      "control_point": true
+    },
+    {
+      "stop_id": "S02",
+      "name": "Mirpur 14 (modeled)",
+      "order": 1,
+      "x": 0.71,
+      "y": 0.171,
+      "control_point": false
+    },
+    {
+      "stop_id": "S03",
+      "name": "Kochukhet (modeled)",
+      "order": 2,
+      "x": 0.864,
+      "y": 0.31,
+      "control_point": false
+    },
+    {
+      "stop_id": "S04",
+      "name": "Kafrul (modeled)",
+      "order": 3,
+      "x": 0.92,
+      "y": 0.5,
+      "control_point": true
+    },
+    {
+      "stop_id": "S05",
+      "name": "Banani DOHS (modeled)",
+      "order": 4,
+      "x": 0.864,
+      "y": 0.69,
+      "control_point": false
+    },
+    {
+      "stop_id": "S06",
+      "name": "Banani Rd 11 (modeled)",
+      "order": 5,
+      "x": 0.71,
+      "y": 0.829,
+      "control_point": false
+    },
+    {
+      "stop_id": "S07",
+      "name": "Chairman Bari (modeled)",
+      "order": 6,
+      "x": 0.5,
+      "y": 0.88,
+      "control_point": false
+    },
+    {
+      "stop_id": "S08",
+      "name": "Mohakhali (modeled)",
+      "order": 7,
+      "x": 0.29,
+      "y": 0.829,
+      "control_point": true
+    },
+    {
+      "stop_id": "S09",
+      "name": "Jahangir Gate (modeled)",
+      "order": 8,
+      "x": 0.136,
+      "y": 0.69,
+      "control_point": false
+    },
+    {
+      "stop_id": "S10",
+      "name": "Agargaon (modeled)",
+      "order": 9,
+      "x": 0.08,
+      "y": 0.5,
+      "control_point": false
+    },
+    {
+      "stop_id": "S11",
+      "name": "Taltola (modeled)",
+      "order": 10,
+      "x": 0.136,
+      "y": 0.31,
+      "control_point": false
+    },
+    {
+      "stop_id": "S12",
+      "name": "Mirpur 2 (modeled)",
+      "order": 11,
+      "x": 0.29,
+      "y": 0.171,
+      "control_point": false
+    }
+  ]
+}

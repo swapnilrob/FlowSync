@@ -1,0 +1,26 @@
+{
+  "fleet_size": 20,
+  "capacity": 50,
+  "step_s": 5,
+  "warmup_s": 1800,
+  "measure_s": 14400,
+  "drain_s": 3600,
+  "control_interval_s": 60,
+  "horizon_s": 900,
+  "max_hold_s": 90,
+  "seed": 42,
+  "scenario": "rush",
+  "mode": "fixed",
+  "approval_mode": "manual",
+  "dwell_base_s": 10,
+  "board_s": 2.0,
+  "alight_s": 1.5,
+  "terminal_turnaround_s": 20,
+  "nominal_dwell_s": 30,
+  "scenario_windows": {
+    "rush":    {"start_min": 75,  "end_min": 165, "demand_mult": 1.5},
+    "traffic": {"start_min": 60,  "end_min": 90,  "segment": ["S05", "S06"], "travel_mult": 1.8},
+    "surge":   {"start_min": 120, "end_min": 135, "stop_id": "S07", "demand_mult": 2.5},
+    "gps":     {"start_min": 100, "end_min": 110, "bus_ids": ["BUS003", "BUS007"]}
+  }
+}
