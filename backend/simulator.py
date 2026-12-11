@@ -92,6 +92,7 @@ class Simulation:
         self.p_bus = np.full(P, -1, dtype=np.int32)
         self.queues: list[deque] = [deque() for _ in range(self.n)]
         self.stop_last_arrival_s = [None] * self.n
+        self.stop_arrivals_cum = [0] * self.n   # aggregate counter, read by telemetry
 
         # records consumed by metrics.py
         self.departures: list[list[float]] = [[] for _ in range(self.n)]
@@ -174,6 +175,7 @@ class Simulation:
             self.queues[o].append(pid)
             self.p_status[pid] = WAITING
             self.stop_last_arrival_s[o] = int(ev.arrival_s[pid])
+            self.stop_arrivals_cum[o] += 1
             self._next_pax += 1
 
     def _arrive_at_stop(self, bus: Bus, stop: int) -> None:

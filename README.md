@@ -18,7 +18,7 @@ and `demand_profiles.csv`. `data/config.json` holds run settings and scenario wi
 ## Status
 - [x] Step 1: data files, validation, seeded external events (T01, T05, T06)
 - [x] Step 2: simulator core (T02–T05, hold validation)
-- [ ] Step 3: telemetry, forecasting, controllers
+- [x] Step 3: telemetry, forecasting, controllers (T07–T10)
 - [ ] Step 4: metrics and benchmark CLI
 - [ ] Step 5: FastAPI
 - [ ] Step 6: React dashboard
