@@ -1,4 +1,4 @@
-"""Single-owner live simulation service (SRS 9).
+"""Single-owner live simulation service.
 
 One SimulationService holds the live run. A background ticker (main.py)
 advances the clock only while status == "running"; every mutation and read

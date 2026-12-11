@@ -16,10 +16,10 @@ NAMES = [
     "Banani Rd 11", "Chairman Bari", "Mohakhali", "Jahangir Gate",
     "Agargaon", "Taltola", "Mirpur 2",
 ]
-# travel seconds per segment (240-360 s per SRS) and km
+# travel seconds per segment (240-360 s) and km
 TRAVEL_S = [300, 270, 330, 300, 240, 285, 360, 315, 270, 300, 255, 315]
 DIST_KM = [1.0, 0.9, 1.2, 1.0, 0.8, 0.95, 1.3, 1.1, 0.9, 1.0, 0.85, 1.1]
-# base arrivals/min per stop (1-3 per SRS); busier hubs higher
+# base arrivals/min per stop (1-3); busier hubs higher
 BASE_RATE = [2.6, 1.4, 1.6, 1.2, 1.5, 2.2, 2.0, 2.8, 1.8, 2.4, 1.3, 1.9]
 
 

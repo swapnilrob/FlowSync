@@ -1,4 +1,4 @@
-"""FlowSync rollout model (SRS 7, Mode C).
+"""FlowSync rollout model (Mode C).
 
 A fast, deterministic, fluid approximation of the next `horizon_s` seconds,
 built ONLY from ObservedState + forecasts:
@@ -8,8 +8,8 @@ built ONLY from ObservedState + forecasts:
 - dwell = 10 + 2B + 1.5A (+ turnaround and timetable slot at the terminal)
 - one candidate action (hold the candidate bus for h seconds) is applied
 
-Cost J = 0.40 W + 0.25 Hvar + 0.25 C + 0.10 D, each term normalised as in
-the SRS table. The same function scores "no action", so options compare on
+Cost J = 0.40 W + 0.25 Hvar + 0.25 C + 0.10 D, each term normalised by
+expected passengers / headway. The same function scores "no action", so options compare on
 the same horizon.
 """
 from __future__ import annotations

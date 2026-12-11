@@ -1,4 +1,4 @@
-"""Step 5 tests: API contract (SRS 9), approval over HTTP, errors (T08/T11)."""
+"""Step 5 tests: API contract, approval over HTTP, errors (T08/T11)."""
 import time
 
 import pytest

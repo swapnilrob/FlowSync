@@ -1,4 +1,4 @@
-"""Load and validate route, demand and run configuration (SRS section 4).
+"""Load and validate route, demand and run configuration.
 
 Everything here is pure data: no simulation logic. Invalid files raise
 DataValidationError with a readable message (test T01).
@@ -133,7 +133,7 @@ def nominal_round_trip_s(route: Route, cfg: RunConfig) -> float:
 
 
 def target_headway_s(route: Route, cfg: RunConfig) -> int:
-    """H = nominal round trip / fleet, rounded to a step (SRS 4)."""
+    """H = nominal round trip / fleet, rounded to a step."""
     h = nominal_round_trip_s(route, cfg) / cfg.fleet_size
     return int(round(h / cfg.step_s) * cfg.step_s)
 

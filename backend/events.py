@@ -1,4 +1,4 @@
-"""Pre-generated, immutable external events (SRS section 5).
+"""Pre-generated, immutable external events.
 
 Events are generated from (route, config.seed, config.scenario) BEFORE any
 strategy runs, so fixed / headway / flowsync see exactly the same passengers,

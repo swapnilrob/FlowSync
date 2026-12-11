@@ -1,4 +1,4 @@
-"""API request schemas (SRS 9). Pydantic rejects bad enums/ranges with 422."""
+"""API request schemas. Pydantic rejects bad enums/ranges with 422."""
 from __future__ import annotations
 
 from typing import Literal

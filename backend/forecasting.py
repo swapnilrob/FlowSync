@@ -1,5 +1,5 @@
 """Demand forecast, travel-time estimate, bus time-positions, headways and
-ETAs. Inputs: ObservedState + static route/config only (SRS 7).
+ETAs. Inputs: ObservedState + static route/config only.
 
 Headway definition used everywhere: each bus gets a "time position" tau =
 nominal seconds from a terminal departure to where it is now (travel at

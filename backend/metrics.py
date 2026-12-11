@@ -1,4 +1,4 @@
-"""Evaluation metrics computed from simulation TRUTH (SRS 11).
+"""Evaluation metrics computed from simulation TRUTH.
 
 Cohort = passengers whose arrival_s is inside the measurement window
 [measure_start, measure_end). Warm-up passengers still affect dynamics but

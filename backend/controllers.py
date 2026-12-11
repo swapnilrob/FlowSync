@@ -1,4 +1,4 @@
-"""Control strategies, confidence fallback and recommendation lifecycle (SRS 7, 8).
+"""Control strategies, confidence fallback and recommendation lifecycle.
 
 Pure policy functions (`headway_policy`, `flowsync_policy`) take only
 ObservedState + estimators + static route/config. They never see the
@@ -21,7 +21,7 @@ from backend.optimizer import rollout_cost
 from backend.telemetry import ObservedState, Telemetry
 
 HOLD_OPTIONS = (30, 60, 90)
-MIN_IMPROVEMENT = 0.001       # SRS initial 0.01; tuned on dev seeds 1-3 (cost scale is small)
+MIN_IMPROVEMENT = 0.001       # initial design value 0.01; tuned on dev seeds 1-5 (cost scale is small)
 FULL_CONFIDENCE = 0.80
 MIN_CONFIDENCE = 0.50
 REC_TTL_S = 60

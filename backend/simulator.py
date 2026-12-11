@@ -1,11 +1,11 @@
-"""Ground-truth bus corridor simulation (SRS section 6).
+"""Ground-truth bus corridor simulation.
 
 One Simulation instance = one run of one strategy on one pre-generated world.
 - step() advances exactly one tick (step_s seconds).
 - snapshot() returns a read-only dict of TRUTH (for metrics / debugging only;
   the controller must use telemetry, never this).
 - request_hold() is the only way a controller can change the simulation; it
-  revalidates the hold against current truth (safety gate, SRS 7).
+  revalidates the hold against current truth (safety gate).
 
 Tick order (fixed, documented):
   1. inject passengers whose arrival_s <= t into stop FIFO queues

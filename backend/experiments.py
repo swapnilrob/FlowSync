@@ -1,4 +1,4 @@
-"""Matched benchmark (SRS 11, FR07).
+"""Matched benchmark.
 
     python -m backend.experiments --seeds 101-110 --scenarios all --out results
 

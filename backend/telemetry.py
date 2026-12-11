@@ -1,5 +1,5 @@
 """Telemetry adapter: the ONLY bridge from simulation truth to what the
-controller is allowed to see (SRS 5, 8).
+controller is allowed to see.
 
 Each tick it samples truth the way field devices would:
 - conductor smartphone: GPS position + phase + occupancy count, when the ping
