@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-11T11:52:50+00:00",
-  "code_version": "fdaaf57",
+  "generated_utc": "2026-12-11T11:56:26+00:00",
+  "code_version": "618576d",
   "seeds": [
     101,
     102,
@@ -78,5 +78,5 @@
       }
     }
   },
-  "wall_time_s": 26.0
+  "wall_time_s": 24.6
 }
