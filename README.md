@@ -15,10 +15,17 @@ python -m pytest backend/tests -q
 `python tools/make_data.py` regenerates `data/stops.json`, `segments.json`
 and `demand_profiles.csv`. `data/config.json` holds run settings and scenario windows.
 
+## Benchmark (150 matched runs, held-out seeds 101–110)
+```bash
+python -m backend.experiments --seeds 101-110 --scenarios all --out results
+python tools/plot_results.py results
+```
+Read `results/evaluation_report.md`. Seeds 1–5 are for tuning only.
+
 ## Status
 - [x] Step 1: data files, validation, seeded external events (T01, T05, T06)
 - [x] Step 2: simulator core (T02–T05, hold validation)
 - [x] Step 3: telemetry, forecasting, controllers (T07–T10)
-- [ ] Step 4: metrics and benchmark CLI
+- [x] Step 4: metrics and benchmark CLI (T13, T14); held-out results in `results/`
 - [ ] Step 5: FastAPI
 - [ ] Step 6: React dashboard

@@ -231,7 +231,8 @@ class Simulation:
                 self._arrive_at_stop(bus, (bus.segment_index + 1) % self.n)
         else:   # dwell or hold: one phase decrement per tick
             if bus.remaining_s > 0:
-                if bus.phase == "hold" and bus.hold_kind == "control":
+                if (bus.phase == "hold" and bus.hold_kind == "control"
+                        and self.cfg.measure_start_s <= self.t < self.cfg.measure_end_s):
                     self.hold_delay_pax_s += len(bus.onboard_ids) * min(dt, bus.remaining_s)
                 bus.remaining_s -= dt
 

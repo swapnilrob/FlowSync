@@ -1,0 +1,822 @@
+[
+  {
+    "seed": 101,
+    "scenario": "normal",
+    "event_hash": "c6b9be54a73d6395",
+    "n_passengers": 6264,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 102,
+    "scenario": "normal",
+    "event_hash": "6fd51337d2c01f4e",
+    "n_passengers": 6210,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 103,
+    "scenario": "normal",
+    "event_hash": "5290bddf0a8b227e",
+    "n_passengers": 6110,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 104,
+    "scenario": "normal",
+    "event_hash": "6189a6a52eb96511",
+    "n_passengers": 6237,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 105,
+    "scenario": "normal",
+    "event_hash": "92c4c66b80cbf150",
+    "n_passengers": 6188,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 106,
+    "scenario": "normal",
+    "event_hash": "ea391f6a8a2d1432",
+    "n_passengers": 6221,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 107,
+    "scenario": "normal",
+    "event_hash": "874826778d850b62",
+    "n_passengers": 6198,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 108,
+    "scenario": "normal",
+    "event_hash": "3c87a794902dd04b",
+    "n_passengers": 6109,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 109,
+    "scenario": "normal",
+    "event_hash": "e1c486b960a0d8be",
+    "n_passengers": 6104,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 110,
+    "scenario": "normal",
+    "event_hash": "f64e5ad468d66c12",
+    "n_passengers": 6190,
+    "windows": {},
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 101,
+    "scenario": "rush",
+    "event_hash": "986e02b95b4d1fb9",
+    "n_passengers": 7368,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 102,
+    "scenario": "rush",
+    "event_hash": "77a0cb359a6af914",
+    "n_passengers": 7400,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 103,
+    "scenario": "rush",
+    "event_hash": "4dad8ad3a6efcd60",
+    "n_passengers": 7325,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 104,
+    "scenario": "rush",
+    "event_hash": "61b37a5d5d96ce18",
+    "n_passengers": 7292,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 105,
+    "scenario": "rush",
+    "event_hash": "e3a6b5c26a94371d",
+    "n_passengers": 7362,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 106,
+    "scenario": "rush",
+    "event_hash": "e7d8235e0cf64aa4",
+    "n_passengers": 7343,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 107,
+    "scenario": "rush",
+    "event_hash": "bc5542afbfca45eb",
+    "n_passengers": 7414,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 108,
+    "scenario": "rush",
+    "event_hash": "2c79efcb23f4934f",
+    "n_passengers": 7286,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 109,
+    "scenario": "rush",
+    "event_hash": "5c9c50176f7d9a99",
+    "n_passengers": 7265,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 110,
+    "scenario": "rush",
+    "event_hash": "386bd43f33442807",
+    "n_passengers": 7321,
+    "windows": {
+      "start_min": 75,
+      "end_min": 165,
+      "demand_mult": 1.5,
+      "start_s": 6300,
+      "end_s": 11700
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 101,
+    "scenario": "traffic",
+    "event_hash": "f06a5bce8258aed8",
+    "n_passengers": 6264,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 102,
+    "scenario": "traffic",
+    "event_hash": "61aa3e2df628fcc5",
+    "n_passengers": 6210,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 103,
+    "scenario": "traffic",
+    "event_hash": "14f79a9bfa891a91",
+    "n_passengers": 6110,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 104,
+    "scenario": "traffic",
+    "event_hash": "17b1d3e946ef8c0b",
+    "n_passengers": 6237,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 105,
+    "scenario": "traffic",
+    "event_hash": "761a4e6f8a5892ae",
+    "n_passengers": 6188,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 106,
+    "scenario": "traffic",
+    "event_hash": "f90342958f8997da",
+    "n_passengers": 6221,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 107,
+    "scenario": "traffic",
+    "event_hash": "db28c2810592603f",
+    "n_passengers": 6198,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 108,
+    "scenario": "traffic",
+    "event_hash": "dc343aaebb13b7e2",
+    "n_passengers": 6109,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 109,
+    "scenario": "traffic",
+    "event_hash": "b46734a8d9779a28",
+    "n_passengers": 6104,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 110,
+    "scenario": "traffic",
+    "event_hash": "bc44658bab52aaee",
+    "n_passengers": 6190,
+    "windows": {
+      "start_min": 60,
+      "end_min": 90,
+      "segment": [
+        "S05",
+        "S06"
+      ],
+      "travel_mult": 1.8,
+      "start_s": 5400,
+      "end_s": 7200
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 101,
+    "scenario": "surge",
+    "event_hash": "2d55057aafa93d71",
+    "n_passengers": 6317,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 102,
+    "scenario": "surge",
+    "event_hash": "c30fa51339bf276c",
+    "n_passengers": 6295,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 103,
+    "scenario": "surge",
+    "event_hash": "2b53f95de998be46",
+    "n_passengers": 6185,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 104,
+    "scenario": "surge",
+    "event_hash": "cce6a418f5e2f88e",
+    "n_passengers": 6288,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 105,
+    "scenario": "surge",
+    "event_hash": "e9de0bbfbc1c2269",
+    "n_passengers": 6212,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 106,
+    "scenario": "surge",
+    "event_hash": "0b9c1b2a9d5acea6",
+    "n_passengers": 6246,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 107,
+    "scenario": "surge",
+    "event_hash": "9d07ee3b287a96c1",
+    "n_passengers": 6290,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 108,
+    "scenario": "surge",
+    "event_hash": "a317f3314811c5de",
+    "n_passengers": 6172,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 109,
+    "scenario": "surge",
+    "event_hash": "f584b4d812247f55",
+    "n_passengers": 6137,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 110,
+    "scenario": "surge",
+    "event_hash": "4aeb8297681047d4",
+    "n_passengers": 6278,
+    "windows": {
+      "start_min": 120,
+      "end_min": 135,
+      "stop_id": "S07",
+      "demand_mult": 2.5,
+      "start_s": 9000,
+      "end_s": 9900
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 101,
+    "scenario": "gps",
+    "event_hash": "d1a8aad1f66c2b4f",
+    "n_passengers": 6264,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 102,
+    "scenario": "gps",
+    "event_hash": "8844f2d5acd4b826",
+    "n_passengers": 6210,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 103,
+    "scenario": "gps",
+    "event_hash": "bb54fd2795074385",
+    "n_passengers": 6110,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 104,
+    "scenario": "gps",
+    "event_hash": "f81fb850fb665777",
+    "n_passengers": 6237,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 105,
+    "scenario": "gps",
+    "event_hash": "d6316dfe913ee7f8",
+    "n_passengers": 6188,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 106,
+    "scenario": "gps",
+    "event_hash": "2c5d537cc7f22aa5",
+    "n_passengers": 6221,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 107,
+    "scenario": "gps",
+    "event_hash": "58104896d69e067b",
+    "n_passengers": 6198,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 108,
+    "scenario": "gps",
+    "event_hash": "ed6fc7b48c597c79",
+    "n_passengers": 6109,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 109,
+    "scenario": "gps",
+    "event_hash": "706f8fe67dd45b2a",
+    "n_passengers": 6104,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  },
+  {
+    "seed": 110,
+    "scenario": "gps",
+    "event_hash": "0b8d35fac679d661",
+    "n_passengers": 6190,
+    "windows": {
+      "start_min": 100,
+      "end_min": 110,
+      "bus_ids": [
+        "BUS003",
+        "BUS007"
+      ],
+      "start_s": 7800,
+      "end_s": 8400
+    },
+    "od_model": "uniform 1-5 stops downstream",
+    "traffic_sigma": 0.08,
+    "telemetry_drop_p": 0.02
+  }
+]

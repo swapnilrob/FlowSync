@@ -4,3 +4,4 @@ pydantic==2.13.5
 numpy==2.5.3
 pytest==9.1.1
 httpx==0.29.0
+matplotlib==3.11.2
