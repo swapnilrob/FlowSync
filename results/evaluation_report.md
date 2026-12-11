@@ -1,6 +1,6 @@
 # FlowSync evaluation report
 
-Generated 2026-12-11T11:56:26+00:00 from code version `618576d`. Seeds [101, 102, 103, 104, 105, 106, 107, 108, 109, 110] (held-out evaluation seeds), scenarios normal, rush, traffic, surge, gps, 150 runs. Target headway H = 210 s, fleet 20, capacity 50.
+Generated 2026-12-11T11:49:39+00:00 from code version `unknown`. Seeds [101, 102, 103, 104, 105, 106, 107, 108, 109, 110] (held-out evaluation seeds), scenarios normal, rush, traffic, surge, gps, 150 runs. Target headway H = 210 s, fleet 20, capacity 50.
 
 **All data is synthetic.** The corridor is a schematic inspired by the Mirpur–Banani circular; results are simulation outputs, not field measurements.
 

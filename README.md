@@ -27,5 +27,5 @@ Read `results/evaluation_report.md`. Seeds 1–5 are for tuning only.
 - [x] Step 2: simulator core (T02–T05, hold validation)
 - [x] Step 3: telemetry, forecasting, controllers (T07–T10)
 - [x] Step 4: metrics and benchmark CLI (T13, T14); held-out results in `results/`
-- [ ] Step 5: FastAPI
+- [x] Step 5: FastAPI (`uvicorn backend.main:app --port 8000`, docs at http://localhost:8000/docs)
 - [ ] Step 6: React dashboard

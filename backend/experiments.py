@@ -117,13 +117,14 @@ def summarise(rows: list[dict]) -> tuple[list[dict], list[dict]]:
                 n = len(diffs)
                 md = statistics.fmean(diffs)
                 sd = statistics.stdev(diffs) if n > 1 else 0.0
-                half = t95(n - 1) * sd / math.sqrt(n) if n > 1 else float("nan")
+                half = t95(n - 1) * sd / math.sqrt(n) if n > 1 else None
                 bm = statistics.fmean(b_vals)
                 imp = (bm - statistics.fmean(f_vals)) / bm * 100 if (k in LOWER_IS_BETTER and bm) else None
                 paired.append({"scenario": sc, "metric": k, "baseline": base, "n_pairs": n,
                                "baseline_mean": round(bm, 4), "flowsync_mean": round(statistics.fmean(f_vals), 4),
-                               "mean_diff": round(md, 4), "ci95_low": round(md - half, 4),
-                               "ci95_high": round(md + half, 4),
+                               "mean_diff": round(md, 4),
+                               "ci95_low": None if half is None else round(md - half, 4),
+                               "ci95_high": None if half is None else round(md + half, 4),
                                "improvement_pct": None if imp is None else round(imp, 2),
                                "flowsync_better_in": (f"{wins}/{n}" if (k in LOWER_IS_BETTER
                                                       or k == "completion_rate") else "n/a")})
